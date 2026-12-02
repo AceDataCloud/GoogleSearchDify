@@ -15,12 +15,12 @@ If your Dify server cannot open Marketplace, ask its administrator to enable out
 ## 2. Get an API key with the correct access
 
 1. Sign in at [Ace Data Cloud → Applications](https://platform.acedata.cloud/console/applications?utm_source=dify&utm_medium=referral&utm_campaign=evergreen&utm_content=googlesearchdify_readme_api_key).
-2. Open **General application**. Its API key can access multiple services your account is entitled to use. A service-specific key is limited to that service. For this tutorial, check **Google Search** access and current pricing/balance before generating.
-3. To reuse the selected key, click the copy icon marked **1** below. To create a separate Dify key, click **Manage Keys** marked **2**, then **Create**.
+2. Find **General application**. Its API key can access multiple services your account is entitled to use. A service-specific key is limited to that service. For this tutorial, check **Google Search** access and current pricing/balance before generating.
+3. If the **General application** card shows no key, select **Create API Key** first. Then click the copy icon marked **1** below to reuse the selected key. To create a separate Dify key, click **Manage Keys** marked **2**, then **Create**.
 
 ![Copy an existing API key or open Manage Keys](https://raw.githubusercontent.com/AceDataCloud/GoogleSearchDify/90b3fc0436b8483f60eaf915f081f8320707b3d8/_assets/tutorial/get-api-key-en.png)
 
-4. Give the new key a name, such as `Dify tutorial`. Set expiration and usage/API restrictions only as needed, then click **Create**. Return to the key list or application card and copy the key. If **Allowed APIs** is enabled, include the synchronous API used here: `/serp/google`.
+4. For a separate key created through **Manage Keys**, give it a name, such as `Dify tutorial`. Set expiration and usage/API restrictions only as needed, then click **Create**. Return to the key list or application card and copy the key. If **Allowed APIs** is enabled, include the synchronous API used here: `/serp/google`.
 
 ![Create an optional separate key](https://raw.githubusercontent.com/AceDataCloud/GoogleSearchDify/90b3fc0436b8483f60eaf915f081f8320707b3d8/_assets/tutorial/create-api-key-en.png)
 

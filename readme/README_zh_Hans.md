@@ -2,7 +2,9 @@
 
 在工作流中搜索 Google，返回标题、链接和摘要等结构化结果。
 
-[English](https://github.com/AceDataCloud/GoogleSearchDify/blob/main/README.md) · [服务和价格](https://platform.acedata.cloud/services/a9af5926-e8d8-4c5e-bdef-bbebf19cdbc3?utm_source=dify&utm_medium=referral&utm_campaign=evergreen) · [下载工作流](https://raw.githubusercontent.com/AceDataCloud/GoogleSearchDify/main/docs/quickstart.dify.yml)
+[English](https://github.com/AceDataCloud/GoogleSearchDify/blob/main/README.md) · [服务和价格](https://platform.acedata.cloud/services/a9af5926-e8d8-4c5e-bdef-bbebf19cdbc3?utm_source=dify&utm_medium=referral&utm_campaign=evergreen)
+
+> **第一次搜索**：安装插件并配置 Ace API Key，在 Studio [导入示例工作流](https://raw.githubusercontent.com/AceDataCloud/GoogleSearchDify/v0.1.2/docs/quickstart.dify.yml)，选择凭据并点击 **Test Run**。使用示例查询词或输入你自己的关键词，在 `data.organic` 查看标题和链接。
 
 ## 1. 安装插件
 
@@ -101,8 +103,6 @@ site:dify.ai plugin development
 | 参数错误、400 | 填写查询词，选择 search，本例页码填 1，结果数量填 3。 |
 | 429 限流 | 稍后再试并降低并发；不要打开付费生成的自动重试。 |
 | 超时或 5xx | 先核对请求历史再重试，必要时向支持提供请求的 Trace ID。 |
-
-[下载可导入工作流](https://github.com/AceDataCloud/GoogleSearchDify/raw/refs/heads/main/docs/quickstart.dify.yml)。在 Studio 导入后配置自己的凭据；文件不含任何 Key。
 
 ## 隐私、费用与支持
 

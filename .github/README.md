@@ -4,7 +4,9 @@
 
 Search Google from a workflow and return structured results such as titles, URLs and snippets.
 
-[Simplified Chinese](README_zh_Hans.md) · [Service and pricing](https://platform.acedata.cloud/services/a9af5926-e8d8-4c5e-bdef-bbebf19cdbc3?utm_source=github&utm_medium=referral&utm_campaign=evergreen) · [Download workflow](https://raw.githubusercontent.com/AceDataCloud/GoogleSearchDify/main/docs/quickstart.dify.yml)
+[Simplified Chinese](README_zh_Hans.md) · [Service and pricing](https://platform.acedata.cloud/services/a9af5926-e8d8-4c5e-bdef-bbebf19cdbc3?utm_source=github&utm_medium=referral&utm_campaign=evergreen)
+
+> **Run your first search.** Install the plugin and configure your Ace API key. [Import the example workflow](https://raw.githubusercontent.com/AceDataCloud/GoogleSearchDify/v0.1.2/docs/quickstart.dify.yml) in Studio, select your credential, and choose **Test Run**. Use the example query or enter your own. Open `data.organic` for titles and links.
 
 ## 1. Install
 
@@ -103,8 +105,6 @@ Actual run example; your task ID and media URL will differ.
 | Invalid parameter / 400 | Enter a query, choose search, and set Page to 1 and Number to 3 for this example. |
 | HTTP 429 | Wait, reduce concurrency and check service limits; do not enable automatic paid retries. |
 | Timeout / 5xx | Check request history before trying again. Share the trace ID with support if available. |
-
-[Download the ready-to-import workflow](https://github.com/AceDataCloud/GoogleSearchDify/raw/refs/heads/main/docs/quickstart.dify.yml). Import it in Studio, then configure your own key; the file contains no credentials.
 
 ## Privacy, cost and support
 

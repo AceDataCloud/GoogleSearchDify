@@ -32,8 +32,6 @@ The plugin needs outbound HTTPS access to `api.acedata.cloud`.
 
 4. For a separate key created through **Manage Keys**, give it a name, such as `Dify`. Set expiration and usage/API restrictions only as needed, then click **Create**. Return to the key list or application card and copy the key. If **Allowed APIs** is enabled, include the synchronous API used here: `/serp/google`.
 
-![Create an optional separate key](https://raw.githubusercontent.com/AceDataCloud/GoogleSearchDify/90b3fc0436b8483f60eaf915f081f8320707b3d8/_assets/tutorial/create-api-key-en.png)
-
 Copy only the token string. Do not add `Bearer `, quotation marks, or the screenshot's redacted characters. A platform management token (for example, a `platform-...` token) is not the generation API key this plugin expects. Confirm service access and a sufficient balance before the first run.
 
 ## 3. Authorize Google Search in Dify

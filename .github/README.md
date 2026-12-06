@@ -8,7 +8,13 @@ Search Google from a workflow and return structured results such as titles, URLs
 
 ## 1. Install
 
-Install [Google Search](https://marketplace.dify.ai/plugin/acedatacloud/serp) from Dify Marketplace. For a local install, download the `.difypkg` from [GitHub Releases](https://github.com/AceDataCloud/GoogleSearchDify/releases/latest) and choose **Plugins → Install Plugins → Local Package** if your workspace supports local packages.
+### Install from Dify Marketplace
+
+Open [Google Search](https://marketplace.dify.ai/plugin/acedatacloud/serp) in Dify Marketplace, select **Install**, and choose your workspace.
+
+### Install a local package
+
+If your workspace allows local packages, download the `.difypkg` from [GitHub Releases](https://github.com/AceDataCloud/GoogleSearchDify/releases/latest). In Dify, choose **Plugins → Install Plugins → Local Package** and upload the file.
 
 The plugin needs outbound HTTPS access to `api.acedata.cloud`.
 

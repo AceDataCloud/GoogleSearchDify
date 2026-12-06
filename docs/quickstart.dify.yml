@@ -4,7 +4,7 @@ app:
   icon_background: null
   icon_type: emoji
   mode: workflow
-  name: Google Search Step-by-step Tutorial
+  name: Google Search Workflow
   use_icon_as_answer_icon: false
 dependencies: []
 kind: app
